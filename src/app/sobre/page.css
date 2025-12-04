@@ -1,0 +1,244 @@
+/* === RESET OBRIGATÓRIO === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f7ef;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.page-wrapper {
+  width: 100%;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* === HERO SECTION === */
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  
+  background-image: url('/fundo.png'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Navbar --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  width: 100%;
+}
+
+/* LOGO AUMENTADA NO CSS TAMBÉM */
+.logo-img {
+  width: 120px;
+  height: auto;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  font-size: 1.1rem;
+  padding-bottom: 5px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+}
+
+.nav-links a.active {
+  border-bottom: 3px solid #2f855a;
+}
+
+/* --- Título Hero --- */
+.hero-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+/* === CONTEÚDO PRINCIPAL === */
+.main-content-green {
+  width: 100%;
+  background-color: #dcfce7;
+  padding: 60px 20px;
+  color: #1a1a1a;
+}
+
+.container-center {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.intro-box {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.4rem;
+  line-height: 1.6;
+  font-style: italic;
+  color: #119b1e;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  color: rgb(17, 95, 43);
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* --- Grid da Equipe --- */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  justify-content: center;
+}
+
+.member-card {
+  background: white;
+  border-radius: 15px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.member-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.img-wrapper {
+  margin-bottom: 20px;
+}
+
+.profile-pic {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #dcfce7;
+}
+
+.member-desc {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #444;
+}
+
+/* --- História --- */
+.history-section {
+  background: white;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.history-text {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: justify;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #333;
+}
+
+.history-text p {
+  margin-bottom: 20px;
+}
+
+/* === RODAPÉ === */
+.site-footer {
+  width: 100%;
+  background-color: rgb(17, 95, 43);
+  color: white;
+  padding: 40px 20px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.footer-head {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.footer-col p {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: #e0f2e9;
+}
+
+.footer-copy {
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 20px;
+  font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .navbar { flex-direction: column; gap: 15px; }
+  .hero-content h1 { font-size: 2.5rem; }
+  .history-section { padding: 30px 20px; }
+  .logo-img { width: 100px; }
+}
